@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build 158A",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-std=c++17",
+        "-O2",
+        "-Wall",
+        "${workspaceFolder}/C++/158A.cpp",
+        "-o",
+        "${workspaceFolder}/C++/158A.exe"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"],
+      "detail": "Compile 158A.cpp using g++ (MinGW-w64)"
+    }
+  ]
+}
